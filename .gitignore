@@ -1,0 +1,16 @@
+# macOS
+.DS_Store
+
+# Java build artifacts
+*.class
+
+# Logs
+*.log
+
+# Editors / IDEs
+.vscode/
+.idea/
+*.iml
+
+# OS/others
+Thumbs.db
